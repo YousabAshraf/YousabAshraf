@@ -4,7 +4,7 @@
 
 **Software Engineering Senior · Backend Systems (Python / FastAPI & .NET Core) · Applied AI (RAG & Edge ML)**
 
-Cairo, Egypt · B.Sc. Software Engineering (Ain Shams University & University of East London, 3.5 GPA) · USAID Scholar
+Cairo, Egypt · B.Sc. Software Engineering (Ain Shams University & University of East London) · USAID Scholar
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://yousab-ashraf-github-io.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yousab_Ashraf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousab-ashraf-68320b308/)
